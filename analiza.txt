@@ -1,0 +1,5 @@
+ANALIZA:
+Histogram pokazuje, że zdjęcie ma ciemne i jasne miejsca, więc ma dobrą rozpiętość tonalną.
+Nie ma mocnych pików na końcach, więc zdjęcie nie jest przepalone ani za ciemne.
+Kanały RGB wyglądają normalnie, bez utraty szczegółów.
+Ogólnie zdjęcie jest poprawnie naświetlone i ma dobrą jakość.
